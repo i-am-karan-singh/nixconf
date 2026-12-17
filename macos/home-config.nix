@@ -20,11 +20,10 @@
 			home.file = {
 				".local/share/gtimelog".source = link "${configDir}/gtimelog";
 				".local/share/fish/fish_history".source = link "${configDir}/fish_history";
-				".config/rift".source = link "${configDir}/rift";
 				"Download".source = link downloadDir;
 			};
 
-			home.stateVersion = "26.05";
+			home.stateVersion = "26.11";
 		};
 	};
 }

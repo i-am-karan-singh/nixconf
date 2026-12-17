@@ -14,16 +14,11 @@
 			cleanup = "zap";
 		};
 
-		brews = [
-			"acsandmann/tap/rift"
-		];
-
 		casks =  [
 			"helium-browser" "zoom" "slack" "monitorcontrol" "mac-mouse-fix"
-			"chatgpt" "claude" "opencode-desktop" "cmux" "lm-studio-bionic"
+			"chatgpt" "claude" "opencode-desktop" "lm-studio-bionic" "t3-code"
 			"obsidian" "mactex-no-gui" "texifier" "visual-studio-code" "skim"
-			"tailscale-app" "syncthing-app" "deepseek-harness" "herdr-app"
-			"alfred" "zed-delta" "google-chrome" "t3-code" "cyberduck"
+			"tailscale-app" "herdr-app" "cyberduck"
 		];
 
 		masApps = {

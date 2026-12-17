@@ -11,7 +11,7 @@
 	home = {
 		username = "karan";
 		homeDirectory = "/home/karan";
-		stateVersion = "26.05";
+		stateVersion = "26.11";
 	};
 
 	nixpkgs.config = {
