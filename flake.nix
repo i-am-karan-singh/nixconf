@@ -61,28 +61,5 @@
 				./linux
 			];
 		};
-
-		nixosConfigurations = {
-			thinkpad = nixpkgs.lib.nixosSystem {
-				system = "x86_64-linux";
-				specialArgs = { inherit inputs; };
-				modules = [
-					determinate.nixosModules.default
-					home-manager.nixosModules.home-manager
-					./nixos
-					./profiles/thinkpad.nix
-				];
-			};
-			alienware = nixpkgs.lib.nixosSystem {
-				system = "x86_64-linux";
-				specialArgs = { inherit inputs; };
-				modules = [
-					determinate.nixosModules.default
-					home-manager.nixosModules.home-manager
-					./nixos
-					./profiles/alienware.nix
-				];
-			};
-		};
 	};
 }
