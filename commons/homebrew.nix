@@ -17,8 +17,8 @@
 		casks =  [
 			"helium-browser" "zoom" "slack" "monitorcontrol" "mac-mouse-fix"
 			"chatgpt" "claude" "opencode-desktop" "lm-studio-bionic" "t3-code"
-			"obsidian" "mactex-no-gui" "texifier" "visual-studio-code" "skim"
-			"tailscale-app" "herdr-app" "cyberduck"
+			"obsidian" "texifier" "mactex-no-gui" "visual-studio-code" "skim"
+			"tailscale-app" "herdr-app" "cyberduck" "rex-app" "stablyai/orca/orca"
 		];
 
 		masApps = {

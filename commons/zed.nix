@@ -24,6 +24,7 @@
 				diagnostics = false;
 				metrics = false;
 			};
+			title_bar.show_sign_in = false;
 			lsp.tinymist.settings = {
 				exportPdf = "onSave";
 				outputPath = "$root/$name";
