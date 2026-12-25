@@ -15,9 +15,9 @@
 		};
 
 		casks =  [
-			"helium-browser" "zoom" "slack" "monitorcontrol" "mac-mouse-fix"
+			"helium-browser" "zoom" "slack" "monitorcontrol" "mac-mouse-fix" "utm"
 			"chatgpt" "claude" "opencode-desktop" "lm-studio-bionic" "t3-code"
-			"obsidian" "texifier" "mactex-no-gui" "visual-studio-code" "skim"
+			"obsidian" "texifier" "mactex-no-gui" "visual-studio-code" "skim" "firefox"
 			"tailscale-app" "herdr-app" "cyberduck" "rex-app" "stablyai/orca/orca"
 		];
 
